@@ -1,0 +1,4 @@
+sentiment,mean_daily_pnl,median_daily_pnl,mean_win_rate,mean_drawdown_proxy,mean_trade_count,mean_trade_size,mean_long_ratio,median_leverage_proxy
+Fear,39012.0542,1876.8121,0.3289,58342.4316,792.7333,6199.9629,0.5099,0.2133
+Greed,15847.8846,1008.62,0.3848,26188.5371,294.1205,5872.0257,0.4799,0.6144
+Neutral,19297.3235,1818.5733,0.3319,21394.8694,562.4776,7157.5271,0.4998,0.7446

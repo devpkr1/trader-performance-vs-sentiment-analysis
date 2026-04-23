@@ -1,0 +1,9 @@
+leverage_segment,frequency_segment,consistency_segment,traders,avg_total_pnl,avg_win_rate,avg_trades,avg_size_usd,median_lev_proxy
+High Leverage,Frequent,Inconsistent,5,41916.8443,0.3765,8010.2,6968.3014,1.4557
+High Leverage,Infrequent,Inconsistent,5,52880.0793,0.4024,1062.2,4510.052,1.5944
+Low Leverage,Frequent,Consistent Winners,5,995293.8829,0.506,18071.6,4115.6094,0.131
+Low Leverage,Infrequent,Consistent Winners,5,258567.4783,0.3841,2318.6,3814.1794,0.0187
+High Leverage,Frequent,Consistent Winners,4,720523.2649,0.3899,9237.25,17040.4888,23.5603
+Low Leverage,Infrequent,Inconsistent,4,30986.3558,0.4411,1346.0,2891.6619,0.0149
+High Leverage,Infrequent,Consistent Winners,2,314430.5793,0.2904,986.5,6203.0172,4.4676
+Low Leverage,Frequent,Inconsistent,2,-61852.0579,0.3224,9799.5,1512.557,0.0354
